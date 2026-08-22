@@ -266,56 +266,56 @@ flowchart TD
 ### 1. Main Menu
 Provides options to start the game, view instructions, see the leaderboard, or exit.
 
-![Main Menu](main_menu.png)
+![Main Menu](screenshots/main_menu.png)
 
 ---
 
 ### 2. User Login
 The player enters a username before starting. This is used to track and save their score on the leaderboard.
 
-![User Login](login.png)
+![User Login](screenshots/login.png)
 
 ---
 
 ### 3. Difficulty Selection
 The player selects Easy, Medium, or Hard. Each difficulty changes the game speed by modifying the delay time.
 
-![Difficulty Selection](difficulty.png)
+![Difficulty Selection](screenshots/difficulty.png)
 
 ---
 
 ### 4. Bird Movement
 The bird moves **upward** on spacebar press and **downward** automatically due to simulated gravity (position increments each frame).
 
-![Bird Movement](bird_movement.png)
+![Bird Movement](screenshots/bird_movement.png)
 
 ---
 
 ### 5. Pipe Generation
 Pipes appear **randomly** with a fixed gap and move from right to left, creating obstacles for the bird.
 
-![Pipe Generation](Pipe_generation.png)
+![Pipe Generation](screenshots/Pipe_generation.png)
 
 ---
 
 ### 6. Collision Detection
 The game ends if the bird **hits a pipe** or reaches the **top/bottom boundary** of the screen.
 
-![Collision Detection](collision.png)
+![Collision Detection](screenshots/collision.png)
 
 ---
 
 ### 7. Score System
 Score increases by 1 each time the bird **passes a pipe** successfully. The score is displayed in real time during gameplay.
 
-![Score System](scoreboard.png)
+![Score System](screenshots/scoreboard.png)
 
 ---
 
 ### 8. Leaderboard
 Stores usernames and their highest scores in `users.txt`. If a player replays and scores higher, the previous score is updated. Scores are sorted and displayed in descending order.
 
-![Leaderboard](leaderboard.png)
+![Leaderboard](screenshots/leaderboard.png)
 
 ---
 
@@ -324,9 +324,9 @@ Stores usernames and their highest scores in `users.txt`. If a player replays an
 - If the player reaches score 100 → **"CONGRATULATIONS"** victory screen is shown
 - In both cases the score is saved to the leaderboard
 
-![Game Over](game_over.png)
+![Game Over](screenshots/game_over.png)
 
-![Victory](victory.png)
+![Victory](screenshots/victory.png)
 
 ---
 
