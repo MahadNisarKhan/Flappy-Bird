@@ -266,31 +266,67 @@ flowchart TD
 ### 1. Main Menu
 Provides options to start the game, view instructions, see the leaderboard, or exit.
 
+![Main Menu](screenshots/01_Main_Menu.png)
+
+---
+
 ### 2. User Login
 The player enters a username before starting. This is used to track and save their score on the leaderboard.
+
+![User Login](screenshots/06_Login.png)
+
+---
 
 ### 3. Difficulty Selection
 The player selects Easy, Medium, or Hard. Each difficulty changes the game speed by modifying the delay time.
 
+![Difficulty Selection](screenshots/04_Difficulty.png)
+
+---
+
 ### 4. Bird Movement
 The bird moves **upward** on spacebar press and **downward** automatically due to simulated gravity (position increments each frame).
+
+![Bird Movement](screenshots/07_Gameplay.png)
+
+---
 
 ### 5. Pipe Generation
 Pipes appear **randomly** with a fixed gap and move from right to left, creating obstacles for the bird.
 
+![Pipe Generation](screenshots/08_Pipes.png)
+
+---
+
 ### 6. Collision Detection
 The game ends if the bird **hits a pipe** or reaches the **top/bottom boundary** of the screen.
+
+![Collision Detection](screenshots/08_Pipes.png)
+
+---
 
 ### 7. Score System
 Score increases by 1 each time the bird **passes a pipe** successfully. The score is displayed in real time during gameplay.
 
+![Score System](screenshots/07_Gameplay.png)
+
+---
+
 ### 8. Leaderboard
 Stores usernames and their highest scores in `users.txt`. If a player replays and scores higher, the previous score is updated. Scores are sorted and displayed in descending order.
+
+![Leaderboard](screenshots/03_Leaderboard.png)
+
+---
 
 ### 9. Game Over / Victory Screen
 - If the bird hits an obstacle → **"GAME OVER"** screen is shown with the final score
 - If the player reaches score 100 → **"CONGRATULATIONS"** victory screen is shown
 - In both cases the score is saved to the leaderboard
+
+![Game Over](screenshots/05_Game_Over.png)
+
+![Victory](screenshots/09_Victory.png)
 
 ---
 
