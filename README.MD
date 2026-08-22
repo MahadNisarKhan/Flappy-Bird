@@ -1,10 +1,10 @@
-# Flappy Bird Game
+# 🐦 Flappy Bird Game
 
 A console-based game inspired by **Flappy Bird**, developed in **C++** using **Object-Oriented Programming (OOP)** concepts. The game uses keyboard input, console graphics, file handling, and a leaderboard system. The bird moves vertically while pipes move horizontally. The player presses **spacebar** to keep the bird flying and avoid collisions.
 
 ---
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [Features](#features)
 - [How to Play](#how-to-play)
@@ -20,7 +20,7 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 
 ---
 
-## Features
+## ✨ Features
 
 - Console-based gameplay
 - Menu-driven interface
@@ -37,7 +37,7 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 
 ---
 
-## How to Play
+## 🎮 How to Play
 
 | Key | Action |
 |-----|--------|
@@ -53,7 +53,7 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 
 ---
 
-## Difficulty Levels
+## ⚡ Difficulty Levels
 
 | Level | Game Speed |
 |-------|-----------|
@@ -63,7 +63,7 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |------------|---------|
@@ -77,7 +77,7 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 | Sorting Techniques | Leaderboard sorting |
 | UML | System design |
 
-### Other Concepts Used
+### 🔧 Other Concepts Used
 - Variables & Constants
 - Conditional Statements
 - Loops
@@ -86,18 +86,18 @@ A console-based game inspired by **Flappy Bird**, developed in **C++** using **O
 
 ---
 
-## Build Instructions
+## 🏗️ Build Instructions
 
-### Requirements
+### 📌 Requirements
 - Windows OS
 - MinGW / g++ compiler
 
-### Compile
+### ⚙️ Compile
 ```bash
 g++ flappybird.cpp -o flappybird.exe
 ```
 
-### Run
+### ▶️ Run
 ```bash
 flappybird.exe
 ```
@@ -106,20 +106,17 @@ flappybird.exe
 
 ---
 
-## Project Structure
-
-```
-├── flappybird.cpp      # Main source code
-├── users.txt           # Auto-generated leaderboard file
+## 📁 Project Structure
+├── flappybird.cpp # Main source code
+├── users.txt # Auto-generated leaderboard file
 ├── README.md
 └── .gitignore
-```
 
 ---
 
-## OOP Design
+## 🧠 OOP Design
 
-### Classes
+### 📦 Classes
 
 #### `FlappyBirdGame` — Main Class
 Controls everything in the game.
@@ -158,14 +155,14 @@ Controls everything in the game.
 | `menu()` | Shows main menu |
 | `instructions()` | Shows instructions screen |
 
-#### `UserManager` — Score Management Class
+#### `UserManager` — Score Management Class 👤
 
 | Method | Purpose |
 |--------|---------|
 | `saveScore()` | Saves or updates player score in file |
 | `showLeaderboard()` | Loads, sorts, and displays leaderboard |
 
-### UML Relationships
+### 🔗 UML Relationships
 - **User** → interacts with → `FlappyBirdGame`
 - **FlappyBirdGame** → saves/loads → `users.txt`
 - **Game Logic** → controls → Bird & Pipes
@@ -174,7 +171,7 @@ Controls everything in the game.
 
 ---
 
-## File Handling
+## 💾 File Handling
 
 **File:** `users.txt`
 
@@ -189,9 +186,9 @@ Controls everything in the game.
 
 ---
 
-## Flowcharts
+## 📊 Flowcharts
 
-### Main Menu Flow
+### 🏠 Main Menu Flow
 
 ```mermaid
 flowchart TD
@@ -208,7 +205,7 @@ flowchart TD
 
 ---
 
-### Game Flow
+### 🎮 Game Flow
 
 ```mermaid
 flowchart TD
@@ -238,7 +235,7 @@ flowchart TD
 
 ---
 
-### Leaderboard Flow
+### 🏆 Leaderboard Flow
 
 ```mermaid
 flowchart TD
@@ -261,65 +258,65 @@ flowchart TD
 
 ---
 
-## Game Stages Explained
+## 🖥️ Game Stages Explained
 
-### 1. Main Menu
+### 1. 🏠 Main Menu
 Provides options to start the game, view instructions, see the leaderboard, or exit.
 
 ![Main Menu](screenshots/main_menu.png)
 
 ---
 
-### 2. User Login
+### 2. 🔐 User Login
 The player enters a username before starting. This is used to track and save their score on the leaderboard.
 
 ![User Login](screenshots/login.png)
 
 ---
 
-### 3. Difficulty Selection
+### 3. ⚡ Difficulty Selection
 The player selects Easy, Medium, or Hard. Each difficulty changes the game speed by modifying the delay time.
 
 ![Difficulty Selection](screenshots/difficulty.png)
 
 ---
 
-### 4. Bird Movement
+### 4. 🐦 Bird Movement
 The bird moves **upward** on spacebar press and **downward** automatically due to simulated gravity (position increments each frame).
 
 ![Bird Movement](screenshots/bird_movement.png)
 
 ---
 
-### 5. Pipe Generation
+### 5. 🟩 Pipe Generation
 Pipes appear **randomly** with a fixed gap and move from right to left, creating obstacles for the bird.
 
 ![Pipe Generation](screenshots/Pipe_generation.png)
 
 ---
 
-### 6. Collision Detection
+### 6. 💥 Collision Detection
 The game ends if the bird **hits a pipe** or reaches the **top/bottom boundary** of the screen.
 
 ![Collision Detection](screenshots/collision.png)
 
 ---
 
-### 7. Score System
+### 7. 🏅 Score System
 Score increases by 1 each time the bird **passes a pipe** successfully. The score is displayed in real time during gameplay.
 
 ![Score System](screenshots/scoreboard.png)
 
 ---
 
-### 8. Leaderboard
+### 8. 🏆 Leaderboard
 Stores usernames and their highest scores in `users.txt`. If a player replays and scores higher, the previous score is updated. Scores are sorted and displayed in descending order.
 
 ![Leaderboard](screenshots/leaderboard.png)
 
 ---
 
-### 9. Game Over / Victory Screen
+### 9. 💀 Game Over / 🎉 Victory Screen
 - If the bird hits an obstacle → **"GAME OVER"** screen is shown with the final score
 - If the player reaches score 100 → **"CONGRATULATIONS"** victory screen is shown
 - In both cases the score is saved to the leaderboard
@@ -330,7 +327,7 @@ Stores usernames and their highest scores in `users.txt`. If a player replays an
 
 ---
 
-## Conclusion
+## ✅ Conclusion
 
 This project successfully demonstrates the practical application of **Object-Oriented Programming (OOP)** concepts using C++. The game integrates real-time logic, keyboard handling, console graphics, and file handling to create an interactive and engaging console-based application. It meets its objectives and improves understanding of game development fundamentals and system design.
 
