@@ -1,4 +1,4 @@
-# Mission Impossible — Console-Based Flappy Bird Game
+# Flappy Bird Game
 
 A console-based game inspired by **Flappy Bird**, developed in **C++** using **Object-Oriented Programming (OOP)** concepts. The game uses keyboard input, console graphics, file handling, and a leaderboard system. The bird moves vertically while pipes move horizontally. The player presses **spacebar** to keep the bird flying and avoid collisions.
 
